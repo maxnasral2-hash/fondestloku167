@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sigmaboy",
+  "version": "${version}",
+  "name": "Sigma Boy Boss",
+  "description": "Бессмертный сигма-босс: лазеры, шипы, БПЛА, телепорт и 4 фазы. Призыв: 5 шерсти буквой «⊥» (перевёрнутая Т).",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.sigmaboy.SigmaBoyMod"],
+    "client": ["com.sigmaboy.client.SigmaBoyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
